@@ -1,0 +1,11 @@
+# List your sample names here, one per line
+# These are used by the PBS array job scripts
+# Example:
+MDA_MB_231_cells
+A375_cells
+Clone_MG6_MDA_MB_231
+Clone_AG5_A375
+NIH3T3_cells
+NIH3T3_dead_A375_cells_P_20
+RADIATION_P_100
+4T1_tumor

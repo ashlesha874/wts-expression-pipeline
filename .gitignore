@@ -1,0 +1,29 @@
+# Large genomic files
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.gz
+
+# Large result files
+results/quant/
+results/real_data/
+*_quant/
+salmon_index/
+Trimmed_fastq/
+Raw_fastqc/
+Trimmed_fastqc/
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# HPC work files
+work/
+*.log
+
+# System
+.DS_Store
